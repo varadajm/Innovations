@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Lost & Found</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Campus Lost &amp; Found</h1>
+    <div id="user-area">Not signed in</div>
+  </header>
+
+  <nav>
+    <button class="tab active" data-tab="browse">Browse items</button>
+    <button class="tab" data-tab="post">Post an item</button>
+    <button class="tab" data-tab="mine">My posts</button>
+  </nav>
+
+  <main>
+    <section id="browse" class="page">
+      <h2>Browse items</h2>
+      <p>Lost and found items will appear here.</p>
+    </section>
+
+    <section id="post" class="page hidden">
+      <h2>Post an item</h2>
+      <p>The form to post an item will go here.</p>
+    </section>
+
+    <section id="mine" class="page hidden">
+      <h2>My posts</h2>
+      <p>Your posts and the claims on them will show here.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
